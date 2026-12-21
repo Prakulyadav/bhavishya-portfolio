@@ -1,7 +1,7 @@
-<a href="https://bhavishya-portfolio-indol.vercel.app"><img src="docs/portfolio.svg" width="100%" alt="Bhavishya Yadav • Interactive portfolio • HXTNco, The Oversize Hub and Jarvis"></a>
+<a href="https://bhavishydv.vercel.app"><img src="docs/portfolio.svg" width="100%" alt="Bhavishya Yadav • Interactive portfolio • HXTNco, The Oversize Hub and Jarvis"></a>
 
 <p align="center">
-  <strong><a href="https://bhavishya-portfolio-indol.vercel.app">Open the portfolio ↗</a></strong>
+  <strong><a href="https://bhavishydv.vercel.app">Open the portfolio ↗</a></strong>
   &nbsp; · &nbsp; <a href="#how-it-works">How it works</a>
   &nbsp; · &nbsp; <a href="#run-locally">Run locally</a>
 </p>
