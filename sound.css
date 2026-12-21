@@ -1,0 +1,17 @@
+#by .sbar{position:fixed;z-index:46;left:14px;bottom:14px;display:flex;gap:8px}
+#by .sbar button{display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:40px;background:#151413;color:#fffaf1;font-size:13px;font-weight:700}
+.sbar b{display:flex;gap:2px;align-items:end;height:12px}
+.sbar b i{width:3px;height:3px;background:#ffd36b}
+.sbar [aria-pressed=true] b i{animation:eq .7s ease-in-out infinite alternate}
+.sbar b i:nth-child(2){animation-delay:.2s!important}.sbar b i:nth-child(3){animation-delay:.4s!important}
+@keyframes eq{to{height:12px}}
+.enter-gate{position:fixed;inset:0;z-index:45}
+.enter-gate .shutter{transform:none;transition-duration:.9s}
+.enter-gate.open .a{transform:translateX(-101%)}.enter-gate.open .b{transform:translateX(101%)}
+.enter-gate .hello{position:relative;z-index:31;height:100%;display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;text-align:center;color:#fffaf1;transition:opacity .3s}
+.enter-gate.open .hello{opacity:0}
+.enter-gate h2{font-size:clamp(34px,7vw,96px)}
+#by .enter-gate button{padding:16px 28px;border:2px solid #fffaf1;border-radius:40px;font-weight:800}
+#by .enter-gate button:first-of-type{background:#fffaf1;color:#151413}
+#by #say{justify-self:start;background:#6da0ff;color:#101a3b;padding:14px 20px;font-weight:800}
+#by #say[hidden]{display:none}
